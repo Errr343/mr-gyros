@@ -19,6 +19,7 @@ main{
     border: 2px solid red;
     border-radius:45px;
     margin-top:auto;
+    font-size:23px;
 }
 .bottom:hover{
     color: rgb(255, 0, 0);
@@ -32,7 +33,7 @@ main{
     position:relative;
 }
 
-.bg-images{
+.bg-image{
     width:100%;
     object-fit: cover;
     position: fixed;
