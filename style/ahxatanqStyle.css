@@ -1,7 +1,7 @@
 .head{
     height:70vh;
     width:100%;
-    background-color: rgba(0, 0, 0, 0.199);
+    background-color: rgba(0, 0, 0, 0);
 }
 .main{
     display: flex;
@@ -20,3 +20,33 @@
     object-fit: cover;
 
 }
+.photo{
+    width:50%;
+    object-fit: cover;
+    background-color: white;
+    justify-content: center;
+}
+.photo img{
+    width:100%;
+}
+.header{
+    background-color:white;
+    display: flex;
+    width:100%;
+    flex-direction: row-reverse;
+    gap:40px;
+}
+.title{
+    display: flex;
+    flex-direction: column;
+    font-size:19px;
+    width:50%;
+    gap: 10px;
+    justify-content:center;
+    align-items:flex-start;
+}
+
+
+
+
+
