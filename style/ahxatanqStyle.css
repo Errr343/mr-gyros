@@ -10,9 +10,7 @@
     font-size:44px;
     position: relative;
     width:400px;
-    
-
-    
+      
 }
 .main img{
     position: absolute;
@@ -39,11 +37,27 @@
 .title{
     display: flex;
     flex-direction: column;
-    font-size:19px;
+    font-size:22px;
+    font-weight: bold;
     width:50%;
+    line-height:1.;
     gap: 10px;
     justify-content:center;
     align-items:flex-start;
+}
+.spasarkox{
+    display: flex;
+    justify-content: space-between;
+
+}
+.time{
+    width:50%;
+    display: flex;
+    flex-direction:column;
+}
+main{
+    padding: 50px;
+    background-color:white;
 }
 
 
